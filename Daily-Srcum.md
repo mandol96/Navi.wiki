@@ -36,4 +36,4 @@
 
 ***  
 5월 21일 (수)
-- 강의 듣기, global action
+- global action
