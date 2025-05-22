@@ -37,3 +37,8 @@
 ***  
 5월 21일 (수)
 - global action
+
+***  
+5월 22일 (목)
+- firebase 연동
+
