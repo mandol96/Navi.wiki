@@ -11,7 +11,7 @@
 - RecyclerView 
 - FireStore 데이터 읽어오기
 
-회고: RecyclerView를 하지 않아 어려움이 있었습니다. 주말동안 개념정리를 해보겠습니다. 
+회고: RecyclerView를 최근동안 하지 않아 구현에 어려움이 있었습니다.
 ***
 
 6월 25일 (수)
