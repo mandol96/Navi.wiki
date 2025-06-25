@@ -1,5 +1,7 @@
 ## [Home](Home)
-## [Figma 디자인](Figma-디자인)
+## 기획 및 디자인  
+- [기획 요구 사항](기획-요구-사항)
+- [Figma 디자인](Figma-디자인)
 ## [Naming Convention](Naming-Convention)
 ## [문서화](문서화)
 ## 주간계획 및 회고
