@@ -9,3 +9,4 @@
 - [6주차](6주차-Daily-Scrum)
 
 ## [Figma 디자인](Figma-디자인)
+## [Naming Convention](Naming-Convention)
