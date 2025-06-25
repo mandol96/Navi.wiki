@@ -1,7 +1,7 @@
 ## [Home](Home)
 ## [Figma 디자인](Figma-디자인)
 ## [Naming Convention](Naming-Convention)
-
+## [문서화](문서화)
 ## 주간계획 및 회고
 - [1주차 주간계획 및 회고](1주차-주간-계획-및-회고)
 - [2주차 주간계획 및 회고](2주차-주간-계획-및-회고)
@@ -18,4 +18,3 @@
 - [5주차](4주차-Daily-Scrum)
 - [6주차](5주차-Daily-Scrum)
 - [7주차](6주차-Daily-Scrum)
-## [문서화](문서화)
