@@ -1,12 +1,20 @@
 ## [Home](Home)
+## [Figma 디자인](Figma-디자인)
+## [Naming Convention](Naming-Convention)
 
+## 주간계획 및 회고
+- [1주차 주간계획 및 회고](1주차-주간계획-및-회고)
+- [2주차 주간계획 및 회고](2주차-주간계획-및-회고)
+- [3주차 주간계획 및 회고](3주차-주간계획-및-회고)
+- [4주차 주간계획 및 회고](4주차-주간계획-및-회고)
+- [5주차 주간계획 및 회고](5주차-주간계획-및-회고)
+- [6주차 주간계획 및 회고](6주차-주간계획-및-회고)
+- [7주차 주간계획 및 회고](7주차-주간계획-및-회고)
+- [8주차 주간계획 및 회고](8주차-주간계획-및-회고)
 ## Daily Srcum
 - [1주차](1주차-Daily-Scrum)
 - [2주차](2주차-Daily-Scrum)
 - [3주차](3주차-Daily-Scrum)
-- [4주차](4주차-Daily-Scrum)
-- [5주차](5주차-Daily-Scrum)
-- [6주차](6주차-Daily-Scrum)
-
-## [Figma 디자인](Figma-디자인)
-## [Naming Convention](Naming-Convention)
+- [5주차](4주차-Daily-Scrum)
+- [6주차](5주차-Daily-Scrum)
+- [7주차](6주차-Daily-Scrum)
