@@ -32,6 +32,6 @@
 6월 27일 (금)
 - Firebase Storage에 이미지 저장하기  
 - 사진 개수 최대 5개 설정  
-- Spot, Post 컬렉션에 저장하기
+- Spot, Post 컬렉션에 저장하기  
 회고: 
 ***
