@@ -18,6 +18,6 @@
 - [2주차](2주차-Daily-Scrum)
 - [3주차](3주차-Daily-Scrum)
 - [4주차](4주차-Daily-Scrum)
-- [5주차](5주차-Daily-Scrum)
 - [6주차](6주차-Daily-Scrum)
 - [7주차](7주차-Daily-Scrum)
+- [8주차](8주차-Daily-Scrum)
