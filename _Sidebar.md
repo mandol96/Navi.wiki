@@ -4,6 +4,8 @@
 - [Figma 디자인](Figma-디자인)
 ## [Naming Convention](Naming-Convention)
 ## [기술 공유](기술-공유)
+- [지도API 선정 이유](지도API-선정-이유)
+- [구글 스프레드시트](https://docs.google.com/spreadsheets/d/1I9uKHtYkvSsZuO2O99-WazzFlOwDid2nZwHAaByokOY/edit?gid=0#gid=0)
 ## Daily Srcum & 주간계획 및 회고
 - [1주차](1주차)
 - [2주차](2주차)
