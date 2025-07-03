@@ -3,7 +3,7 @@
 - [기획 요구 사항](기획-요구-사항)
 - [Figma 디자인](Figma-디자인)
 ## [Naming Convention](Naming-Convention)
-## [문서화](문서화)
+## [기술 공유](기술 공유)
 ## Daily Srcum & 주간계획 및 회고
 - [1주차](1주차)
 - [2주차](2주차)
