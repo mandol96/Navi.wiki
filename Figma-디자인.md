@@ -1,4 +1,4 @@
-https://www.figma.com/design/VNzG8TymWZzfJriMut7RkP/%EB%82%98%EB%A7%8C%EC%9D%98%EB%B9%84%EB%B0%80%EC%A7%80%EB%8F%84?node-id=0-1&p=f&t=6ONfpKsldZMyxcCp-0
+[Figma](https://www.figma.com/design/VNzG8TymWZzfJriMut7RkP/%EB%82%98%EB%A7%8C%EC%9D%98%EB%B9%84%EB%B0%80%EC%A7%80%EB%8F%84?node-id=0-1&p=f&t=6ONfpKsldZMyxcCp-0)
 
 ![지도](https://github.com/user-attachments/assets/06d04f68-db9e-4fa1-aceb-0b84d7c39384)  
 저장한 장소들을 커스텀 마커로 표시해줍니다.  
