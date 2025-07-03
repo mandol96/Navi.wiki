@@ -3,7 +3,7 @@
 - [기획 요구 사항](기획-요구-사항)
 - [Figma 디자인](Figma-디자인)
 ## [Naming Convention](Naming-Convention)
-## [기술 공유]
+## 기술 공유
 - [지도API 선정 이유](지도API-선정-이유)
 - [구글 스프레드시트](구글-스프레드시트)
 ## Daily Srcum & 주간계획 및 회고
